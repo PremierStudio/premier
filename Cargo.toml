@@ -33,7 +33,7 @@ premier-ssh = { version = "0.1.0", path = "crates/premier-ssh" }
 premier-trace = { version = "0.1.0", path = "crates/premier-trace" }
 premier-server = { version = "0.1.0", path = "crates/premier-server" }
 
-aes-gcm = "0.10"
+aes-gcm = "0.11"
 age = "0.11"
 aho-corasick = "1"
 anyhow = "1"
