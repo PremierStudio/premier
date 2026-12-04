@@ -47,7 +47,7 @@ clap = { version = "4", features = ["derive", "env"] }
 flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
 globset = "0.4"
 hex = "0.4"
-hmac = "0.12"
+hmac = "0.13"
 http = "1"
 http-body-util = "0.1"
 hyper = { version = "1", features = ["full"] }
